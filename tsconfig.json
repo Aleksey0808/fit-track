@@ -1,0 +1,18 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true
+  },
+  "include": [
+    "App.tsx",
+    "index.ts",
+    "src/context/**/*.ts",
+    "src/context/**/*.tsx",
+    "src/components/**/*.ts",
+    "src/components/**/*.tsx",
+    "src/data/**/*.ts",
+    "src/screens/**/*Screen.tsx",
+    "src/types/**/*.ts",
+    "src/utils/**/*.ts"
+  ]
+}

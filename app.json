@@ -1,0 +1,122 @@
+{
+	"expo": {
+		"name": "Caspian Resource",
+		"slug": "caspianresource",
+		"scheme": "caspianresource",
+		"version": "1.0.0",
+		"orientation": "default",
+		"icon": "./assets/logoOrder.png",
+		"userInterfaceStyle": "light",
+		"newArchEnabled": false,
+		"splash": {
+			"image": "./assets/logoOrder.png",
+			"resizeMode": "contain",
+			"backgroundColor": "#ffffff"
+		},
+		"ios": {
+			"supportsTablet": false,
+			"infoPlist": {
+				"LSApplicationQueriesSchemes": ["about"],
+				"NSLocationWhenInUseUsageDescription": "We use your location to personalize recommendations and improve your app experience.",
+				"NSLocationAlwaysAndWhenInUseUsageDescription": "We use your location in the background to provide links and relevant offers.",
+				"NSPhotoLibraryUsageDescription": "This app requires access to your photo library to upload and display images.",
+				"NSPhotoLibraryAddUsageDescription": "This app requires permission to save images to your photo library.",
+				"NSCameraUsageDescription": "This app requires access to the camera to be used inside WebView.",
+				"NSMicrophoneUsageDescription": "This app requires access to the microphone for audio/video usage inside WebView.",
+				"SKAdNetworkItems": [
+					{
+						"SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork"
+					},
+					{
+						"SKAdNetworkIdentifier": "n38lu8286q.skadnetwork"
+					},
+					{
+						"SKAdNetworkIdentifier": "cstr6suwn9.skadnetwork"
+					},
+					{
+						"SKAdNetworkIdentifier": "eqhxz8m8av.skadnetwork"
+					}
+				]
+			},
+			"bundleIdentifier": "com.cccaspinnnresouurcce",
+			"associatedDomains": ["caspianresource.onelink.me"]
+		},
+		"android": {
+			"workflow": "managed",
+			"adaptiveIcon": {
+				"foregroundImage": "./assets/logoOrder.png",
+				"backgroundColor": "#ffffff"
+			},
+			"package": "com.cccaspinnnresouurcce",
+			"permissions": [
+				"com.google.android.gms.permission.AD_ID",
+				"android.permission.CAMERA",
+				"android.permission.INTERNET",
+				"android.permission.RECORD_AUDIO",
+				"ACCESS_FINE_LOCATION",
+				"android.permission.ACCESS_COARSE_LOCATION",
+				"android.permission.ACCESS_FINE_LOCATION"
+			],
+			"googleServicesFile": "./app/google-services.json"
+		},
+		"web": {
+			"favicon": "./assets/logoOrder.png"
+		},
+		"plugins": [
+			"@react-native-firebase/app",
+			[
+				"onesignal-expo-plugin",
+				{
+					"mode": "production"
+				}
+			],
+			[
+				"expo-build-properties",
+				{
+					"ios": {
+						"useFrameworks": "static",
+						"forceStaticLinking": ["RNFBApp"],
+						"deploymentTarget": "15.1",
+						"stripDebugSymbols": true,
+						"enableBitcode": false
+					}
+				}
+			],
+			[
+				"react-native-appsflyer",
+				{
+					"shouldUseStrictMode": false
+				}
+			]
+		],
+		"extra": {
+			"eas": {
+				"projectId": "1197824e-cf8f-4f27-962f-8d42270d4e50",
+				"build": {
+					"experimental": {
+						"ios": {
+							"appExtensions": [
+								{
+									"targetName": "OneSignalNotificationServiceExtension",
+									"bundleIdentifier": "com.cccaspinnnresouurcce.OneSignalNotificationServiceExtension",
+									"entitlements": {
+										"com.apple.security.application-groups": [
+											"group.com.cccaspinnnresouurcce.onesignal"
+										]
+									}
+								}
+							]
+						}
+					}
+				}
+			}
+		},
+		"runtimeVersion": "1.0.0",
+		"updates": {
+			"requestHeaders": {
+				"expo-channel-name": "caspianresource"
+			},
+			"url": "https://u.expo.dev/1197824e-cf8f-4f27-962f-8d42270d4e50"
+		}
+	}
+}

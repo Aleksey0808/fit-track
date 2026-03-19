@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "351098466897",
+    "project_id": "caspian-resource",
+    "storage_bucket": "caspian-resource.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351098466897:android:cb31d41fb95bb001013e70",
+        "android_client_info": {
+          "package_name": "com.caaaspianresssourcee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxo4PtvNcoda1abG2S_7GmbI4AuC0fT-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351098466897:android:1dad96704c04871b013e70",
+        "android_client_info": {
+          "package_name": "com.cccaspinnnresouurcce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxo4PtvNcoda1abG2S_7GmbI4AuC0fT-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
